@@ -4,7 +4,7 @@
   <h1>Hi there, I'm Maykom Mykael 👋</h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=Websites+%26+Systems+Development+Student;Game+Developer+%26+3D+Enthusiast;UI%2FUX+%26+Digital+Designer;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=Computer+Science+Student+at+URI+Santo+%C3%82ngelo;Game+Developer+%26+3D+Enthusiast;2nd+Place+at+IAConnect+Hackathon;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
   </a>
 </div>
 
@@ -12,13 +12,19 @@
 
 ### 👨‍💻 About Me
 
+**Hello! I'm Maykom Mykael, a Computer Science student and aspiring Game Developer.**
+
 <img align="right" width="320" src="https://i.pinimg.com/736x/66/fd/b6/66fdb6ca7dbf683dd3161325a9883510.jpg" alt="Coding Setup" />
 
-- 🎓 Student of **Websites and Systems Development**
-- 🎮 Focused on **Game Development** (Roblox Studio & Godot) and **3D Modeling**
-- 🎨 Passionate about **UI/UX Design**, interface prototyping, and interactive experiences
-- 💡 Always exploring new technologies across web, systems, scripting, and hardware
-- 📫 Reach me out via **LinkedIn** or **Email** below
+- 🎓 Currently pursuing a Bachelor's degree in **Computer Science** at **URI – Santo Ângelo**
+- 🎯 Currently focused on breaking into the **Game Development industry** and learning new technologies
+- 🎮 Shipped **2 complete games** — ***Disaster Dash*** and ***Last Day at Work*** — handling end-to-end development: ideation, game architecture, UI/UX design, core gameplay loops, scripting, and software engineering best practices
+- 🏆 **2nd Place Winner** at the **IAConnect Hackathon**
+- 🌍 **Languages:**
+  - 🇧🇷 **Portuguese:** Native
+  - 🇺🇸 **English:** Upper-Intermediate *(working toward fluency)*
+  - 🇪🇸 **Spanish:** Basic *(working toward fluency)*
+- 📫 Feel free to connect with me via **Gmail** or **LinkedIn** below!
 
 <br clear="right"/>
 
