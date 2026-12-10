@@ -4,7 +4,7 @@
   <h1>Hi there, I'm Maykom Mykael 👋</h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=Computer+Science+Student+at+URI+Santo+%C3%82ngelo;Game+Developer+%26+3D+Enthusiast;2nd+Place+at+IAConnect+Hackathon;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=Computer+Science+Student+at+URI+Santo+%C3%82ngelo;Game+Developer+%26+3D+Enthusiast;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
   </a>
 </div>
 
