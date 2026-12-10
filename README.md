@@ -17,7 +17,7 @@
 - 🎓 Student of **Websites and Systems Development**
 - 🎮 Focused on **Game Development** (Roblox Studio & Godot) and **3D Modeling**
 - 🎨 Passionate about **UI/UX Design**, clean interfaces, and interactive experiences
-- 💡 Always exploring new technologies across web, scripting, and hardware
+- 💡 Always exploring new technologies across web, systems, scripting, and hardware
 - 📫 Reach me out via **LinkedIn** or **Email** below
 
 <br clear="right"/>
@@ -28,12 +28,15 @@
 
 ## 🛠️ Languages & Tools
 
-### 🌐 Web, Database & General
+### 🌐 Web, Systems & General
 
 | Languages | Database | Hardware & Versioning | Design |
 | :--- | :--- | :--- | :--- |
 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> JavaScript | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> PostgreSQL | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> Git | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> Figma |
 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" /> Python | | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" /> Arduino | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" /> C | | | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" /> C++ | | | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" /> C# | | | |
 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> HTML5 | | | |
 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> CSS3 | | | |
 
@@ -45,6 +48,7 @@
 | :--- | :--- | :--- |
 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" /> Lua | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" /> Godot Engine | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" /> Blender |
 | <img width="22" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Lua-Logo.svg" /> Luau | <img width="22" src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Roblox_Studio_Logo_2022.svg" /> Roblox Studio | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" /> C# | | |
 
 </div>
 
