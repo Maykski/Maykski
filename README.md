@@ -14,7 +14,7 @@
 
 **Hello! I'm Maykom Mykael, a Computer Science student and aspiring Game Developer.**
 
-<img align="right" width="320" src="https://i.pinimg.com/736x/66/fd/b6/66fdb6ca7dbf683dd3161325a9883510.jpg" alt="Coding Setup" />
+<img align="right" width="280" src="https://github.com/user-attachments/assets/2e0c70ef-5432-4eb5-8c57-a21c25dda965" alt="Coding Animation" />
 
 - 🎓 Currently pursuing a Bachelor's degree in **Computer Science** at **URI – Santo Ângelo**
 - 🎯 Currently focused on breaking into the **Game Development industry** and learning new technologies
