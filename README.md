@@ -16,7 +16,7 @@
 
 - 🎓 Student of **Websites and Systems Development**
 - 🎮 Focused on **Game Development** (Roblox Studio & Godot) and **3D Modeling**
-- 🎨 Passionate about **UI/UX Design**, clean interfaces, and interactive experiences
+- 🎨 Passionate about **UI/UX Design**, interface prototyping, and interactive experiences
 - 💡 Always exploring new technologies across web, systems, scripting, and hardware
 - 📫 Reach me out via **LinkedIn** or **Email** below
 
@@ -30,15 +30,14 @@
 
 ### 🌐 Web, Systems & General
 
-| Languages | Database | Hardware & Versioning | Design |
-| :--- | :--- | :--- | :--- |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> JavaScript | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> PostgreSQL | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> Git | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> Figma |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" /> Python | | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" /> Arduino | |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" /> C | | | |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" /> C++ | | | |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" /> C# | | | |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> HTML5 | | | |
-| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> CSS3 | | | |
+| Languages | Frameworks & Data | Database | UI & Design | Hardware & Tools |
+| :--- | :--- | :--- | :--- | :--- |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> JavaScript | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" /> React | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> PostgreSQL | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> HTML5 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> Git |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" /> Python | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" /> JSON | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" /> SQL | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> CSS3 | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" /> Arduino |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" /> Java | | | <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" /> Figma | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" /> C | | | | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" /> C++ | | | | |
+| <img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" /> C# | | | | |
 
 <br>
 
